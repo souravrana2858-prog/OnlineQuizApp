@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Makes the website work properly on mobile screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Online Quiz Application</title>
+
+    <!-- Connects the CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- HOME PAGE -->
+        <div id="home-screen" class="box">
+
+            <h1>Online Quiz Application</h1>
+
+            <p class="subtitle">
+                Test Your Knowledge!
+            </p>
+
+            <!-- Student enters their name -->
+            <label for="student-name">Enter Your Name</label>
+
+            <input
+                type="text"
+                id="student-name"
+                placeholder="Enter your name"
+            >
+
+            <!-- Student selects a subject -->
+            <label for="subject">Select Subject</label>
+
+            <select id="subject">
+                <option value="computer">Computer</option>
+                <option value="science">Science</option>
+                <option value="gk">General Knowledge</option>
+            </select>
+
+            <!-- Starts the quiz -->
+            <button id="start-button">Start Quiz</button>
+
+            <p id="error-message"></p>
+
+            <!-- Displays previous quiz scores -->
+            <div class="history">
+
+                <h2>High Score History</h2>
+
+                <ul id="history-list">
+                    <!-- Saved scores appear here -->
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUIZ PAGE -->
+        <div id="quiz-screen" class="box hide">
+
+            <h1>Online Quiz</h1>
+
+            <!-- Displays student name and subject -->
+            <p id="student-info"></p>
+
+            <h3 id="question-number"></h3>
+
+            <!-- Countdown timer -->
+            <p id="timer">Time: 30 seconds</p>
+
+            <!-- Question appears here -->
+            <h2 id="question"></h2>
+
+            <!-- Answer buttons are created using JavaScript -->
+            <div id="answer-buttons"></div>
+
+            <!-- Moves to the next question -->
+            <button id="next-button" disabled>
+                Next Question
+            </button>
+
+        </div>
+
+
+        <!-- RESULT PAGE -->
+        <div id="result-screen" class="box hide">
+
+            <h1>Quiz Completed!</h1>
+
+            <h2 id="result-name"></h2>
+
+            <!-- Displays final score -->
+            <p id="score"></p>
+
+            <!-- Displays percentage -->
+            <p id="percentage"></p>
+
+            <!-- Returns to homepage -->
+            <button id="home-button">
+                Back to Home
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Connects JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
